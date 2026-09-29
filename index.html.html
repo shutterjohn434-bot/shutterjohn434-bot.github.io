@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>John Shutter | Mechanical & Manufacturing Engineer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef0eb;--ink:#17212b;--mute:#4d5b68;--line:#17212b;--acc:#c2410c;--card:#f7f8f5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a22;--ink:#e6ebe8;--mute:#9fb0bd;--line:#8fa3b3;--acc:#fb923c;--card:#17222c}}
+:root[data-theme="dark"]{--bg:#111a22;--ink:#e6ebe8;--mute:#9fb0bd;--line:#8fa3b3;--acc:#fb923c;--card:#17222c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.06rem/1.65 "Source Serif 4",Georgia,serif}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.lab,nav{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav{display:flex;gap:22px;padding:18px 0;font-size:1.05rem;font-weight:500;flex-wrap:wrap;border-bottom:2px solid var(--line)}
+nav a{text-decoration:none}nav a:hover{color:var(--acc)}
+nav .me{margin-right:auto;font-weight:700;font-size:1.2rem}
+header{padding:64px 0 48px}
+h1{font-size:clamp(3.4rem,11vw,7rem);line-height:.9;margin:0 0 20px;font-weight:700;letter-spacing:-.01em}
+.sub{font-size:1.25rem;max-width:34em;color:var(--mute);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font-family:"Barlow Condensed",Arial,sans-serif;font-weight:700;font-size:1.1rem;padding:10px 20px;border:2px solid var(--line);text-decoration:none}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding:48px 0;border-top:2px solid var(--line)}
+h2{font-size:2.4rem;margin:0 0 24px;line-height:1}
+p{max-width:38em;margin:0 0 1em}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:8px}
+.sk h3{font-size:1.3rem;margin:0 0 8px;color:var(--acc)}
+.sk p{margin:0;font-size:1rem;color:var(--mute)}
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;margin-bottom:36px}
+.job .lab{font-weight:500;color:var(--mute);font-size:1.1rem}
+.job h3{font-size:1.6rem;margin:0}
+.job .co{color:var(--mute);margin:0 0 10px}
+ul{margin:0;padding-left:1.1em;max-width:40em}li{margin-bottom:8px}
+.sheet{background:var(--card);border:2px solid var(--line);margin-bottom:28px}
+.sheet .body{padding:20px 22px}
+.sheet h3{font-size:1.75rem;line-height:1.05;margin:0 0 10px}
+.sheet p{margin:0 0 14px;font-size:1rem;max-width:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:0;max-width:none}
+.tags li{margin:0;font-family:"Barlow Condensed",Arial,sans-serif;font-size:1rem;border:1px solid var(--line);padding:1px 10px}
+.tb{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--line)}
+.tb div{padding:8px 14px;border-right:1px solid var(--line);min-width:0}
+.tb div:last-child{border-right:0}
+.tb small{display:block;font-family:"Barlow Condensed",Arial,sans-serif;font-size:.85rem;color:var(--mute);line-height:1.2}
+.tb b{font-family:"Barlow Condensed",Arial,sans-serif;font-size:1.15rem;font-weight:700}
+.tb .sn b{color:var(--acc)}
+.big{font-size:clamp(1.6rem,4vw,2.4rem);font-family:"Barlow Condensed",Arial,sans-serif;font-weight:700;line-height:1.1;margin:0 0 20px}
+footer{padding:28px 0 40px;border-top:2px solid var(--line);color:var(--mute);font-size:.95rem}
+@media (max-width:640px){.job{grid-template-columns:1fr}.tb{grid-template-columns:1fr 1fr}.tb div:nth-child(2){border-right:0}.tb div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (prefers-reduced-motion:no-preference){header h1{animation:d .7s ease-out both}@keyframes d{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav aria-label="Main"><a class="me" href="#top">John Shutter</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<header id="top">
+<h1>John Shutter</h1>
+<p class="sub">Mechanical and manufacturing engineer working on electromechanical systems, from simulation through documentation to the production floor. Based in Boston, Massachusetts.</p>
+<div class="btns"><a class="btn p" href="#projects">See the projects</a><a class="btn" href="mailto:shutterjohn434@gmail.com">Email me</a></div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I care most about the parts of the job that don't show up in a CAD file: the work instruction that prevents the same defect twice, the redline that makes a procedure legible to the person actually running it.</p>
+<p>I like problems with a right answer that has to be proven, not just argued for: a safety factor, a torque spec, a tolerance. I'm comfortable owning that proof end to end.</p>
+<p>Outside formal experience, I'll spend a weekend machining a chocolate mold just to learn new software. Building something real is how I learn fastest.</p>
+<div class="sk">
+<div><h3>Quality &amp; Process</h3><p>AS9100, J-STD-001, RCCA, redlining, KPI tracking, MIL-SPEC torque</p></div>
+<div><h3>Systems &amp; Software</h3><p>MES, MRP, PDM, PLM, SAP, Creo, ANSYS, Fusion 360, Siemens NX, SolidWorks, Mastercam, OpenRocket</p></div>
+<div><h3>Design &amp; Tooling</h3><p>GD&amp;T, DFM, fixture design</p></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="job">
+<div class="lab">Jan 2025 – Jun 2026</div>
+<div><h3>Associate Manufacturing Engineer</h3><p class="co">L3Harris Technologies, Melbourne, FL</p>
+<ul>
+<li>Led cross-functional RCCA investigations across RF and electromechanical assembly lines for satellite and ground communication hardware, driving a sustained drop in recurring in-process defects.</li>
+<li>Redlined manufacturing processes and test procedures to support AS9100 compliance across multiple programs, with zero documentation-related findings.</li>
+<li>Authored and released 150+ work instructions across 5+ programs, including review of electronics workmanship procedures governed by J-STD-001.</li>
+<li>Defined torque requirements and tooling specifications per MIL standards for new program procurements.</li>
+</ul></div>
+</div>
+<div class="job">
+<div class="lab">Jun – Aug 2024</div>
+<div><h3>Manufacturing Engineer Intern</h3><p class="co">L3Harris Technologies, Northampton, MA</p>
+<ul>
+<li>Optimized the manufacturing process, cutting production lead times 5% and improving quality.</li>
+<li>Designed 5+ tools and fixtures in Creo for optical imaging system assemblies, applying GD&amp;T and DFM to improve repeatability and reduce operator variability.</li>
+<li>Supported documentation for cable and harness assembly, including routings and work instructions for optical and sensor subsystem integration.</li>
+<li>Used PLM and SAP to streamline tooling development, and worked with floor operators to resolve in-process assembly issues.</li>
+</ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="big">Nine project sheets, from flight hardware to CNC parts.</p>
+
+<article class="sheet"><div class="body"><h3>Wire Arc Additive Manufacturing: Topology Optimization</h3>
+<p>Led simulation and structural work on a WAAM commercialization project. Topology optimization in Fusion 360 cut a lower control arm's mass by 56% while holding a 3.62 safety factor under static load. Direct Energy Deposition and FEA in ANSYS managed thermal gradients and hot spots, extending layer cooldown up to 10% in select regions to reduce warping. Wire feed rate, arc temperature and base-plate preheating were tuned against the simulation data.</p>
+<ul class="tags"><li>ANSYS</li><li>Fusion 360</li><li>Topology Optimization</li><li>DED</li><li>Thermal Analysis</li></ul></div>
+<div class="tb"><div><small>Role</small><b>Simulation Lead</b></div><div><small>Date</small><b>Dec 2024</b></div><div><small>Scope</small><b>1:1 Scale</b></div><div class="sn"><small>Sheet</small><b>01 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Spaceport America Cup: Airbrake Systems Integration</h3>
+<p>Directed a team integrating live sensor data into a competition rocket's airbrake system, enabling in-flight flap deployment to hit a target apogee under Spaceport America Cup safety standards. Defined system requirements with a multidisciplinary team, modeled drag effects during deployment, and built in automatic disengagement on power loss as a core safety protocol.</p>
+<ul class="tags"><li>Systems Integration</li><li>Aerospace</li><li>Sensor Fusion</li><li>Safety Protocols</li></ul></div>
+<div class="tb"><div><small>Role</small><b>Systems Integration Lead</b></div><div><small>Date</small><b>Feb 2024</b></div><div><small>Scope</small><b>Flight Hardware</b></div><div class="sn"><small>Sheet</small><b>02 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Solar Panel Support Structure: Sahara Desert Conditions</h3>
+<p>Designed a 6061-T6 aluminum support structure for a 50 lb solar panel rated for Sahara thermal and load conditions. FEA across three iterations, from 15 to 17 support pillars, held the safety factor above 1.3 under a 223 N downward load. Thermal analysis showed expansion-driven deformation as the governing failure mode, informing a 5–10° tilt that balanced sun exposure against dust accumulation.</p>
+<ul class="tags"><li>FEA</li><li>Material Selection</li><li>Thermal Analysis</li><li>Structural Design</li></ul></div>
+<div class="tb"><div><small>Role</small><b>Structural Analysis</b></div><div><small>Date</small><b>2023</b></div><div><small>Scope</small><b>1:1 Scale</b></div><div class="sn"><small>Sheet</small><b>03 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Level 1 High-Powered Rocket: Structural Design</h3>
+<p>Designed and built a Level 1 high-power rocket optimized for parachute deployment and flight stability, using center-of-pressure and center-of-gravity analysis in OpenRocket. Reduced drag with an epoxy coating and sanded surface finish, and applied safety protocols to protect the airframe through flight and recovery.</p>
+<ul class="tags"><li>OpenRocket</li><li>Aerodynamics</li><li>Safety Protocols</li></ul></div>
+<div class="tb"><div><small>Role</small><b>Structural Design Lead</b></div><div><small>Date</small><b>Feb 2024</b></div><div><small>Scope</small><b>Flight Hardware</b></div><div class="sn"><small>Sheet</small><b>04 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Centrifugal Turbine Blade: Additive Manufacturing Simulation</h3>
+<p>Simulated the additive build process for a centrifugal turbine blade in Siemens NX, modeling layer adhesion, material properties and build orientation against structural integrity and thermal behavior. Worked with a team to evaluate how each parameter shifted part performance ahead of a physical build.</p>
+<ul class="tags"><li>Siemens NX</li><li>AM Simulation</li><li>CAD Modeling</li><li>Thermal Analysis</li></ul></div>
+<div class="tb"><div><small>Role</small><b>Simulation Engineer</b></div><div><small>Date</small><b>2023</b></div><div><small>Scope</small><b>Sim Only</b></div><div class="sn"><small>Sheet</small><b>05 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Aluminum Business Card Holder: CNC Machining</h3>
+<p>Manufactured an aluminum business card holder end to end in Mastercam: CAM toolpath design, G-code generation and machine setup, with a focus on dimensional precision and finish quality in a lightweight, durable design.</p>
+<ul class="tags"><li>Mastercam</li><li>CNC Machining</li><li>G-Code</li><li>CAM Design</li></ul></div>
+<div class="tb"><div><small>Role</small><b>CNC Programmer</b></div><div><small>Date</small><b>Feb 2023</b></div><div><small>Scope</small><b>1:1 Scale</b></div><div class="sn"><small>Sheet</small><b>06 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Mastercam Chocolate Mold: CNC Machining</h3>
+<p>Built a release-optimized chocolate mold in Mastercam to learn CAM fundamentals (toolpaths, G-code, machine setup) with clean release geometry and a finish suitable for direct CNC transfer.</p>
+<ul class="tags"><li>Mastercam</li><li>CNC Machining</li><li>G-Code</li><li>CAM Design</li></ul></div>
+<div class="tb"><div><small>Role</small><b>CNC Programmer</b></div><div><small>Date</small><b>2023</b></div><div><small>Scope</small><b>1:1 Scale</b></div><div class="sn"><small>Sheet</small><b>07 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>Foosball Table: CAD Modeling</h3>
+<p>Modeled a fully detailed foosball table in SolidWorks, verifying mechanical fit and structural integrity of moving components while matching real-world dimensions and gameplay function.</p>
+<ul class="tags"><li>SolidWorks</li><li>CAD Modeling</li><li>Structural Integrity</li></ul></div>
+<div class="tb"><div><small>Role</small><b>CAD Designer</b></div><div><small>Date</small><b>Apr 2022</b></div><div><small>Scope</small><b>Model Only</b></div><div class="sn"><small>Sheet</small><b>08 of 09</b></div></div></article>
+
+<article class="sheet"><div class="body"><h3>LEGO Car Recreation: CAD Modeling</h3>
+<p>Modeled a brick-accurate car replica in SpaceClaim, capturing the dimensions and features of the original vehicle while validating assembly stability and structural soundness of a non-conventional build material.</p>
+<ul class="tags"><li>SpaceClaim</li><li>CAD Modeling</li><li>Structural Analysis</li></ul></div>
+<div class="tb"><div><small>Role</small><b>CAD Designer</b></div><div><small>Date</small><b>Sep 2023</b></div><div><small>Scope</small><b>Model Only</b></div><div class="sn"><small>Sheet</small><b>09 of 09</b></div></div></article>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Open to mechanical and manufacturing engineering roles. The best way to reach me is email or LinkedIn.</p>
+<div class="btns"><a class="btn p" href="mailto:shutterjohn434@gmail.com">shutterjohn434@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/john-shutter-3185a0439" rel="noopener">LinkedIn</a></div>
+</section>
+<footer>John Shutter, Boston, Massachusetts</footer>
+</div>
+</body>
+</html>
